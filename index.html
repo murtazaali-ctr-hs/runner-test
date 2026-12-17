@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <canvas id="game" width="800" height="300" aria-label="Endless runner game"></canvas>
+      <p class="hint">Tap the game or press Space to jump.</p>
+    </main>
+    <!-- Each feature area has its own file. game.js runs the loop and calls the others. -->
+    <script src="world.js"></script>
+    <script src="player.js"></script>
+    <script src="score.js"></script>
+    <script src="sound.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
